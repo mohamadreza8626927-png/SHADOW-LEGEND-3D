@@ -1,0 +1,28 @@
+from setuptools import setup
+
+PRC_DATA = """
+load-display pandagles2
+aux-display pandagles
+notify-level info
+"""
+
+setup(
+    name="ShadowLegend3D",
+    version="2.0.0",
+    options={
+        "build_apps": {
+            "application_id": "com.shadowlegend.game",
+            "android_version_code": 1,
+            "platforms": ["android"],
+            "gui_apps": {
+                "Shadow Legend 3D": "SHADOW_LEGEND_3D_v2.py",
+            },
+            "plugins": [
+                "pandagles2",
+                "pandagles",
+            ],
+            "extra_prc_data": PRC_DATA,
+        },
+    },
+    classifiers=["Topic :: Games/Entertainment"],
+)
